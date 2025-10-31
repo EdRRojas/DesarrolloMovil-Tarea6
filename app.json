@@ -1,4 +1,10 @@
 {
   "name": "Tarea6",
-  "slug": "Tarea6"
+  "slug": "Tarea6",
+  "plugins": [
+    "expo-router"
+  ],
+  "android": {
+    "package": "com.edrrojas.Tarea6"
+  }
 }

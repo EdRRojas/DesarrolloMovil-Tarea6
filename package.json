@@ -3,6 +3,21 @@
   "version": "1.0.0",
   "homepage": "http://killdream.github.com/Black",
   "author": "Quildreen Motta (http://killdream.github.com/)",
-  "main": "./src/black.js",
-  "private": true
+  "main": "expo-router/entry",
+  "private": true,
+  "dependencies": {
+    "expo": "~49.0.0",
+    "expo-constants": "~18.0.10",
+    "expo-linking": "~8.0.8",
+    "expo-router": "~6.0.14",
+    "expo-status-bar": "~3.0.8",
+    "react": "18.2.0",
+    "react-native": "0.72.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0"
+  },
+  "scripts": {
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  }
 }
